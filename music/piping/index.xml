@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Piping on blog.lrossi.xyz</title>
+    <link>http://localhost:1313/archie/music/piping/</link>
+    <description>Recent content in Piping on blog.lrossi.xyz</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <copyright>© lrossi.xyz</copyright>
+    <lastBuildDate>Tue, 27 Jan 2026 14:29:59 +0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/archie/music/piping/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Crunluath</title>
+      <link>http://localhost:1313/archie/music/piping/crunluath/</link>
+      <pubDate>Tue, 27 Jan 2026 14:29:59 +0100</pubDate>
+      <guid>http://localhost:1313/archie/music/piping/crunluath/</guid>
+      <description>&lt;h1 id=&#34;crunluath&#34;&gt;Crunluath&lt;/h1&gt;&#xA;&lt;p&gt;&lt;em&gt;Crunluaths&lt;/em&gt; are a piping technique most beginners struggle with.&lt;/p&gt;&#xA;&lt;p&gt;More info on the &lt;a href=&#34;https://thepipingcentre.co.uk&#34;&gt;NPC website&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

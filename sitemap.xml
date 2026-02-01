@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://localhost:1313/archie/articles/20260127/</loc>
+    <lastmod>2026-01-27T14:29:59+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/archie/categories/</loc>
+    <lastmod>2026-01-27T14:29:59+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/archie/articles/</loc>
+    <lastmod>2026-01-27T14:29:59+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/archie/</loc>
+    <lastmod>2026-01-27T14:29:59+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/archie/music/piping/crunluath/</loc>
+    <lastmod>2026-01-27T14:29:59+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/archie/music/</loc>
+    <lastmod>2026-01-27T14:29:59+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/archie/music/piping/</loc>
+    <lastmod>2026-01-27T14:29:59+01:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/archie/about/</loc>
+  </url><url>
+    <loc>http://localhost:1313/archie/misc/</loc>
+  </url><url>
+    <loc>http://localhost:1313/archie/music/notation/</loc>
+  </url><url>
+    <loc>http://localhost:1313/archie/tags/</loc>
+  </url>
+</urlset>
